@@ -15,6 +15,8 @@ function M.project_view()
 	    '--type', 'f',
 	    '--strip-cwd-prefix',
 	    '-e', '.h',
+	    '-e', '.S',
+	    '-e', '.isa',
 	    '-e', '.hh',
 	    '-e', '.cpp',
 	    '-e', '.inl',

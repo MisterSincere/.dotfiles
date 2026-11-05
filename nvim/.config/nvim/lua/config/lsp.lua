@@ -245,6 +245,26 @@ vim.lsp.config("html", {
     filetypes = { "twig", "html", "templ", "jinja" }
 })
 
+local osv_root = "/home/kaffeekind/programming/osv"
+vim.lsp.config("clangd", {
+    cmd = function(dispatchers, config)
+	local cmd = { "clangd" }
+
+	if config.root_dir == osv_root then
+	    cmd = {
+		"podman", "exec", "-i", "-w", "/workspace",
+		"osv-dev", "clangd",
+		"--background-index",
+		"--compile-commands-dir=/workspace",
+		"--query-driver=/usr/bin/g++,/usr/bin/gcc",
+		"--path-mappings=" .. osv_root .. "=/workspace",
+	    }
+	end
+
+	return vim.lsp.rpc.start(cmd, dispatchers)
+    end,
+})
+
 vim.lsp.enable({ "clangd", "ts_ls", "vue_ls", "phpactor", "html", "pylsp", "tinymist", "lua_ls", "twiggy_language_server", "stylelint" })
 
 vim.diagnostic.config({

@@ -101,6 +101,10 @@ return {
 	    require("mini.pairs").setup()
 	end,
     },
+
+    {
+	"sindrets/diffview.nvim",
+    }
 }
 
 --Plug('folke/lazydev.nvim')
