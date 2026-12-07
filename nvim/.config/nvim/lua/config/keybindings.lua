@@ -30,7 +30,8 @@ map.n("<F2>", ":Mason<CR>", {silent=true,noremap=false})
 -- neotest
 map.n("<leader>tr", require("neotest").run.run)
 map.n("<leader>tR", function () require("neotest").run.run(vim.fn.expand("%")) end)
-map.n("<leader>ts", require("neotest").summary.open)
+map.n("<leader>ts", require("neotest").summary.toggle)
+map.n("<leader>tw", require("neotest").watch.toggle)
 map.n("<leader>to", function () require("neotest").output_panel.open() end)
 
 -- cmake building

@@ -245,6 +245,14 @@ vim.lsp.config("html", {
     filetypes = { "twig", "html", "templ", "jinja" }
 })
 
+vim.lsp.config("phpactor", {
+    cmd = {
+	"/usr/bin/php8.2",
+	vim.fn.expand("~/.local/share/nvim/mason/packages/phpactor/phpactor.phar"),
+	"language-server",
+    },
+})
+
 vim.lsp.enable({ "clangd", "ts_ls", "vue_ls", "phpactor", "html", "pylsp", "tinymist", "lua_ls", "twiggy_language_server", "stylelint" })
 
 vim.diagnostic.config({
