@@ -35,11 +35,14 @@ button:hover {
 	color: @left_mods_hover_fg;
 }
 #custom-media {
-	background-color: @media_bg;
-	padding-left: 5px;
-	padding-right: 0;
-	color: @media_fg;
-	min-width: 100px;
+    font-family: "Ubuntu", "Font Awesome 7 Free", sans-serif;
+}
+#custom-media {
+    background-color: @media_bg;
+    padding-left: 5px;
+    padding-right: 0;
+    color: @media_fg;
+    min-width: 100px;
 }
 
 /* CENTER */
@@ -118,6 +121,9 @@ button:hover {
 #temperature.critical {
 	background-color: #eb4d4b;
 }
+#pulseaudio {
+    font-family: "Ubuntu", "Font Awesome 7 Free Solid", sans-serif;
+}
 #pulseaudio.muted {
 	background-color: #90b1b1;
 	color: #2a5c45;
@@ -155,8 +161,8 @@ label:focus {
 #custom-soccer-right-left,
 #custom-timer-right-end,
 #custom-timer-right-left {
-	font-family: Nerd Font;
-	font-size: 24px;
+	font-family: "Symbols Nerd Font";
+	font-size: 30px;
 	padding: 0;
 	background-color: @bar_bg;
 }
@@ -168,7 +174,7 @@ label:focus {
 }
 #custom-left-end-right {
 	color: @left_mods_bg;
-	font-size: 25px;
+	font-size: 30px;
 	box-shadow: inset 0px 1px @left_mods_bg;
 }
 #custom-right-end-left,
@@ -213,4 +219,29 @@ label:focus {
 	padding: 0;
 	background-color: @ws_bg;
 	box-shadow: inset 0px 3px @right_mods_bg;
+}
+
+/* Apply the separator font to the labels inside custom modules */
+#custom-media-end-left label,
+#custom-media-end-right label,
+#custom-std-end-left label,
+#custom-std-end-right label,
+#custom-left-end-right label,
+#custom-right-end-right label,
+#custom-right-end-left label,
+#custom-soccer-right-right label,
+#custom-soccer-right-left label,
+#custom-timer-right-end label,
+#custom-timer-right-left label {
+    font-family: "CaskaydiaCove Nerd Font";
+    font-size: 24px;
+}
+
+#custom-std-end-left label,
+#custom-std-end-right label {
+    font-size: 21px;
+}
+
+#custom-left-end-right label {
+    font-size: 25px;
 }
